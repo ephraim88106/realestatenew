@@ -78,6 +78,7 @@ live:true로 등록**해야 사이트에 노출됨(방법론 8-b 참조). lawd�
   - ⚠️ 2026-11-27 예약 실행 **미처리(16회째 데이터 소스 차단)**: `realestatenew.pages.dev`(실거래 API) curl 000(프록시 CONNECT 403). 우회 없음, 검증 없는 JSON 재작성 안 함(체크박스 `[ ]` 유지). 사람 조치: 허용 도메인에 `realestatenew.pages.dev` 추가.
   - ⚠️ 2026-11-29 예약 실행 **미처리(18회째 데이터 소스 차단)**: `realestatenew.pages.dev` 실거래 API curl 000(프록시 CONNECT 403). 우회 없음, 검증 없는 JSON 재작성 안 함(체크박스 `[ ]` 유지). 마지막 데이터 재작성 2026-10-04, 56일째 갱신 없음. 사람 조치: 허용 도메인에 `realestatenew.pages.dev` 추가.
   - ⚠️ 2026-11-30 예약 실행 **미처리(19회째 데이터 소스 차단)**: `realestatenew.pages.dev`·`apis.zigbang.com`·`namu.wiki`·`apis.data.go.kr` 전부 curl 000(프록시 403). 우회 없음, 검증 없는 JSON 재작성 안 함. 구글·네이버 자동완성 403 → WebSearch 대체(해당 없음, 발행 작업 아님). 사람 조치: 예약 태스크 환경 네트워크 허용 도메인에 `realestatenew.pages.dev`(필수)·`apis.zigbang.com`·`namu.wiki` 추가.
+  - ⚠️ 2026-12-01 예약 실행 **미처리(20회째 데이터 소스 차단)**: `realestatenew.pages.dev` CONNECT 403(connect_rejected) 동일. 검증 없는 JSON 재작성 안 함. 사람 조치: 예약 환경 허용 도메인에 `realestatenew.pages.dev` 추가.
   - ⚠️ 2026-11-28 예약 실행 **미처리(17회째 데이터 소스 차단)**: `realestatenew.pages.dev`(실거래 API) curl 000(프록시 CONNECT 403). 우회 없음, 검증 없는 JSON 재작성 안 함(체크박스 `[ ]` 유지). 사람 조치: 허용 도메인에 `realestatenew.pages.dev` 추가.
 
 > 참고: 신규 동은 실거래·나무위키 조사 결과 84㎡ 아파트 실거래가 거의 없거나
