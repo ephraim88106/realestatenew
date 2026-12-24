@@ -290,3 +290,4 @@ live:true로 등록**해야 사이트에 노출됨(방법론 8-b 참조). lawd�
   등록명 개수를 그대로 단지 수로 세면 세대수·거래건수가 전부 틀어진다.
   - ⚠️ 2026-12-22 예약 실행 **미처리(38회째 데이터 소스 차단)**: `realestatenew.pages.dev` curl 000(프록시 CONNECT 403). 우회 없음, 검증 없는 JSON 재작성 안 함(체크박스 `[ ]` 유지). 사람 조치: 허용 도메인에 `realestatenew.pages.dev` 추가.
   - ⚠️ 2026-12-23 예약 실행 **미처리(39회째 데이터 소스 차단)**: `realestatenew.pages.dev` curl 000(프록시 CONNECT 403). 우회 없음, 검증 없는 JSON 재작성 안 함(체크박스 `[ ]` 유지). 사람 조치: 허용 도메인에 `realestatenew.pages.dev` 추가.
+  - ⚠️ 2026-12-24 예약 실행 **미처리(40회째 데이터 소스 차단)**: `realestatenew.pages.dev` curl 000(프록시 CONNECT 403). 우회 없음, 검증 없는 JSON 재작성 안 함(체크박스 `[ ]` 유지). 사람 조치: 허용 도메인에 `realestatenew.pages.dev` 추가.
