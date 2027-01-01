@@ -298,3 +298,4 @@ live:true로 등록**해야 사이트에 노출됨(방법론 8-b 참조). lawd�
   - ⚠️ 2026-12-29 예약 실행 **미처리(45회째 데이터 소스 차단)**: `realestatenew.pages.dev` curl 000(프록시 CONNECT 403). 우회 없음, 검증 없는 JSON 재작성 안 함(체크박스 `[ ]` 유지). 사람 조치: 허용 도메인에 `realestatenew.pages.dev` 추가.
   - ⚠️ 2026-12-30 예약 실행 **미처리(46회째 데이터 소스 차단)**: `realestatenew.pages.dev` curl 000(프록시 CONNECT 403). 우회 없음, 검증 없는 JSON 재작성 안 함(체크박스 `[ ]` 유지). 사람 조치: 허용 도메인에 `realestatenew.pages.dev` 추가.
   - ⚠️ 2026-12-31 예약 실행 **미처리(47회째 데이터 소스 차단)**: `realestatenew.pages.dev` curl 000(프록시 CONNECT 403). 우회 없음, 검증 없는 JSON 재작성 안 함(체크박스 `[ ]` 유지). 사람 조치: 허용 도메인에 `realestatenew.pages.dev` 추가.
+  - ⚠️ 2027-01-01 예약 실행 **미처리(48회째 데이터 소스 차단)**: `realestatenew.pages.dev` curl 000(프록시 CONNECT 403). 우회 없음, 검증 없는 JSON 재작성 안 함(체크박스 `[ ]` 유지). 사람 조치: 허용 도메인에 `realestatenew.pages.dev` 추가.
